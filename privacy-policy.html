@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade - Sábado Adventista</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidade - Adventista</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -48,128 +48,129 @@
         }
         .lang-switch:hover { background: rgba(232, 168, 73, 0.1); }
         .hidden { display: none; }
+            .todo { background: #F4D58D; color: #08081A; padding: 0 .3rem; border-radius: 4px; }
+        nav { margin-bottom: 1rem; }
+        nav button { margin-right: .4rem; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <button class="lang-switch" onclick="toggleLang()">
-            <span id="lang-label">English Version</span>
-        </button>
-
-        <!-- PORTUGUESE -->
-        <div id="pt">
-            <h1>Politica de Privacidade</h1>
-            <p class="date">Data de vigencia: 13 de abril de 2026</p>
-
-            <p>A aplicacao <strong>Sabado Adventista</strong> ("nos", "a app") respeita a sua privacidade. Esta politica explica que dados sao acedidos, como sao utilizados e os seus direitos.</p>
-
-            <h2>1. Dados que acedemos</h2>
-            <ul>
-                <li><strong>Localizacao do dispositivo</strong> - Utilizada exclusivamente para calcular o horario do por do sol na sua regiao. A localizacao e processada localmente no seu dispositivo e nunca e enviada para servidores externos.</li>
-                <li><strong>Preferencias da app</strong> - Idioma, tema, versiculos favoritos e configuracoes de notificacao. Todos armazenados localmente no seu dispositivo.</li>
-                <li><strong>Token de notificacao</strong> - Se ativar as notificacoes push (opcional), um token e gerado pelo sistema operativo para entregar as notificacoes. As notificacoes sao agendadas localmente.</li>
-            </ul>
-
-            <h2>2. Dados que NAO recolhemos</h2>
-            <ul>
-                <li>Nao recolhemos dados pessoais identificaveis (nome, email, telefone).</li>
-                <li>Nao utilizamos sistemas de analytics ou rastreamento.</li>
-                <li>Nao enviamos dados para servidores externos.</li>
-                <li>Nao partilhamos dados com terceiros.</li>
-                <li>Nao exibimos publicidade.</li>
-            </ul>
-
-            <h2>3. Armazenamento de dados</h2>
-            <p>Todos os dados sao armazenados localmente no seu dispositivo usando AsyncStorage. Nao temos acesso a estes dados. Se desinstalar a app, todos os dados sao automaticamente removidos.</p>
-
-            <h2>4. Permissoes</h2>
-            <ul>
-                <li><strong>Localizacao</strong> - Necessaria para calcular o horario exato do por do sol. Pode negar esta permissao; a app continuara a funcionar com uma localizacao predefinida.</li>
-                <li><strong>Notificacoes</strong> - Opcional. Permite receber lembretes do inicio do Sabado e versiculos diarios.</li>
-            </ul>
-
-            <h2>5. Apoio ao projeto (compras in-app)</h2>
-            <p>A app oferece a possibilidade de apoiar o projeto atraves de ofertas unicas ou apoio mensal. Estas compras sao processadas exclusivamente pela App Store da Apple — a app nao recebe os seus dados de pagamento (cartao, morada, etc.). O processamento e validacao das compras e feito atraves do RevenueCat, um servico que gere subscricoes mobile e que pode receber um identificador anonimo associado a sua compra (sem qualquer dado pessoal). O apoio mensal renova automaticamente; pode cancelar a qualquer momento em <strong>Definicoes do iPhone &gt; Apple ID &gt; Subscricoes</strong>.</p>
-
-            <h2>6. Seguranca</h2>
-            <p>Os dados pessoais permanecem no seu dispositivo e nao sao transmitidos para servidores nossos. Apenas o processamento de compras (atraves da Apple e RevenueCat) sai do dispositivo e segue os padroes de seguranca dessas plataformas.</p>
-
-            <h2>7. Privacidade de criancas</h2>
-            <p>A app nao recolhe dados de nenhum utilizador, incluindo criancas menores de 13 anos. Nao existe registo de conta nem recolha de informacao pessoal.</p>
-
-            <h2>8. Alteracoes a esta politica</h2>
-            <p>Podemos atualizar esta politica periodicamente. Quaisquer alteracoes serao publicadas nesta pagina com a data de vigencia atualizada.</p>
-
-            <h2>9. Contacto</h2>
-            <p>Se tiver questoes sobre esta politica de privacidade, contacte-nos em:<br>
-            <a href="mailto:adventistsabbathapp@gmail.com">adventistsabbathapp@gmail.com</a></p>
-        </div>
-
-        <!-- ENGLISH -->
-        <div id="en" class="hidden">
-            <h1>Privacy Policy</h1>
-            <p class="date">Effective date: April 13, 2026</p>
-
-            <p>The <strong>Sabado Adventista</strong> application ("we", "the app") respects your privacy. This policy explains what data is accessed, how it is used, and your rights.</p>
-
-            <h2>1. Data we access</h2>
-            <ul>
-                <li><strong>Device location</strong> - Used exclusively to calculate sunset times in your area. Location is processed locally on your device and is never sent to external servers.</li>
-                <li><strong>App preferences</strong> - Language, theme, favorite verses, and notification settings. All stored locally on your device.</li>
-                <li><strong>Notification token</strong> - If you enable push notifications (optional), a token is generated by the operating system to deliver notifications. Notifications are scheduled locally.</li>
-            </ul>
-
-            <h2>2. Data we do NOT collect</h2>
-            <ul>
-                <li>We do not collect personally identifiable information (name, email, phone).</li>
-                <li>We do not use analytics or tracking systems.</li>
-                <li>We do not send data to external servers.</li>
-                <li>We do not share data with third parties.</li>
-                <li>We do not display advertising.</li>
-            </ul>
-
-            <h2>3. Data storage</h2>
-            <p>All data is stored locally on your device using AsyncStorage. We have no access to this data. If you uninstall the app, all data is automatically removed.</p>
-
-            <h2>4. Permissions</h2>
-            <ul>
-                <li><strong>Location</strong> - Required to calculate exact sunset times. You may deny this permission; the app will continue to work with a default location.</li>
-                <li><strong>Notifications</strong> - Optional. Allows you to receive Sabbath start reminders and daily verses.</li>
-            </ul>
-
-            <h2>5. Project support (in-app purchases)</h2>
-            <p>The app offers the option to support the project through one-time donations or monthly support. These purchases are processed exclusively by Apple's App Store — the app does not receive your payment data (card, address, etc.). Purchase processing and validation is handled through RevenueCat, a service that manages mobile subscriptions and may receive an anonymous identifier associated with your purchase (without any personal data). Monthly support renews automatically; you can cancel at any time in <strong>iPhone Settings &gt; Apple ID &gt; Subscriptions</strong>.</p>
-
-            <h2>6. Security</h2>
-            <p>Personal data remains on your device and is not transmitted to our servers. Only purchase processing (through Apple and RevenueCat) leaves the device and follows the security standards of those platforms.</p>
-
-            <h2>7. Children's privacy</h2>
-            <p>The app does not collect data from any user, including children under 13. There is no account registration or personal information collection.</p>
-
-            <h2>8. Changes to this policy</h2>
-            <p>We may update this policy periodically. Any changes will be posted on this page with an updated effective date.</p>
-
-            <h2>9. Contact</h2>
-            <p>If you have questions about this privacy policy, contact us at:<br>
-            <a href="mailto:adventistsabbathapp@gmail.com">adventistsabbathapp@gmail.com</a></p>
-        </div>
-    </div>
-
-    <script>
-        let currentLang = 'pt';
-        function toggleLang() {
-            if (currentLang === 'pt') {
-                document.getElementById('pt').classList.add('hidden');
-                document.getElementById('en').classList.remove('hidden');
-                document.getElementById('lang-label').textContent = 'Versao Portuguesa';
-                currentLang = 'en';
-            } else {
-                document.getElementById('en').classList.add('hidden');
-                document.getElementById('pt').classList.remove('hidden');
-                document.getElementById('lang-label').textContent = 'English Version';
-                currentLang = 'pt';
-            }
-        }
-    </script>
+<div class="container">
+<nav><button class="lang-switch" onclick="show('pt')">Português</button><button class="lang-switch" onclick="show('en')">English</button><button class="lang-switch" onclick="show('es')">Español</button></nav>
+<div id="pt">
+<h1>Política de privacidade</h1>
+<p class="date">Em vigor a partir de 27 de dezembro de 2026</p>
+<h2>1. Quem somos</h2>
+<p>A Adventista é um projeto independente, sem ligação oficial à Igreja Adventista do Sétimo Dia. O responsável pelo tratamento dos dados é Hugo de Oliveira Venâncio, desenvolvedor independente, em Portugal. A aplicação é publicada nas lojas sob a conta de programador Wonderbiz. Contacto: <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>.</p>
+<h2>2. Em resumo</h2>
+<ul><li>Podes ler, ouvir e estudar sem conta. Notas, orações, favoritos e progresso ficam só no teu telemóvel.</li><li>Se seguires uma igreja, gostares de uma publicação ou disseres «Eu vou», isso fica no nosso servidor, ligado a uma sessão pseudónima: um identificador técnico aleatório, sem nome nem email.</li><li>Só tem conta com email quem gere o perfil de uma igreja ou administra a app.</li><li>Não há publicidade nem rastreio, e não vendemos dados.</li></ul>
+<h2>3. O que fica só no teu telemóvel</h2>
+<p>Favoritos, notas, sublinhados, orações, testemunhos, progresso dos planos, notas da Lição e a igreja que marcas como «A minha igreja». Não os recebemos. Se apagares a app sem fazeres uma cópia de segurança, perdem-se.</p>
+<h2>4. Localização</h2>
+<p>Serve para calcular o pôr do sol, sugerir o país e ordenar as igrejas por distância. Não a recebemos. Para saber em que país estás, a app usa o serviço de mapas do próprio telemóvel (da Apple ou da Google), que recebe as coordenadas. Podes recusar esta permissão.</p>
+<h2>5. Seguir igrejas, gostos e «Eu vou»</h2>
+<p>Na primeira vez que usas uma destas ações, a app cria uma sessão pseudónima: um identificador técnico aleatório, sem nome nem email. Não crias conta nem nos dás dados que te identifiquem. Guardamos com esse identificador as igrejas que segues, os teus gostos, os eventos a que vais e as denúncias que fazes. Se já tens conta de igreja, ficam ligados a ela. As igrejas só veem os totais, nunca quem foi. O administrador vê o motivo de uma denúncia para a poder tratar.</p>
+<p>Seguir uma igreja pode revelar a tua religião, que a lei protege de forma especial (artigo 9.º do RGPD). Por isso só o guardamos com o teu consentimento explícito, dado antes da primeira destas ações, e podes retirá-lo quando quiseres: deixa de seguir, tira o gosto ou desmarca «Eu vou», e o registo é apagado.</p>
+<h2>6. Quem gere uma igreja</h2>
+<p>Para pedir a verificação do perfil guardamos o teu email, nome, função na igreja e telefone. Servem para confirmar que representas a igreja e para entrares com um código. Só os administradores da app os veem. As pessoas que gerem o mesmo perfil veem o nome e a função umas das outras. Para gerir uma página de igreja tens de ter pelo menos 18 anos.</p>
+<p>São públicas as informações, fotografias e publicações que colocares no perfil da igreja. Antes de publicares fotografias em que apareçam pessoas, sobretudo crianças, pede autorização.</p>
+<h2>7. Compras</h2>
+<p>Os pagamentos do Adventista+ são tratados pela Apple ou pela Google; nunca vemos os teus dados de pagamento. O RevenueCat confirma se a subscrição está ativa e recebe um identificador técnico pseudónimo e o histórico de compras nesta app.</p>
+<h2>8. Serviços que usamos</h2>
+<p>Usamos estes subcontratantes, que tratam dados por nossa conta e segundo as nossas instruções:</p>
+<ul><li>Supabase (Supabase Pte. Ltd., Singapura): guarda os dados das igrejas e das contas, alojados na União Europeia, na Irlanda. Temos com a Supabase um contrato de tratamento de dados (artigo 28.º do RGPD) e Cláusulas Contratuais-Tipo para eventuais acessos ou transferências fora do Espaço Económico Europeu.</li><li>Resend (Estados Unidos): envia o email com o código único de entrada. Recebe o teu email. Temos um contrato de tratamento de dados; a transferência assenta na certificação da Resend no EU-U.S. Data Privacy Framework e em Cláusulas Contratuais-Tipo.</li><li>RevenueCat (Estados Unidos): confirma as subscrições com um identificador técnico pseudónimo. Temos um contrato de tratamento de dados e a transferência assenta em Cláusulas Contratuais-Tipo.</li></ul>
+<p>Há ainda serviços externos de conteúdos e média: GitHub, YouTube, Adventech e Unsplash, além dos serviços da Igreja Adventista, dos mapas e dos escritos de Ellen White. Quando a app carrega conteúdos, vídeos ou imagens destes serviços, o teu dispositivo liga-se diretamente a eles. Esses terceiros recebem o endereço IP e os dados técnicos do pedido e tratam-nos como responsáveis autónomos, segundo as suas próprias políticas de privacidade. Os vídeos são mostrados pelo YouTube.</p>
+<h2>9. Porque podemos usar estes dados</h2>
+<ul><li>Seguir igrejas, gostos e presenças («Eu vou») em sessões pseudónimas: o teu consentimento explícito, dado antes (artigo 6.º, n.º 1, alínea a), e artigo 9.º, n.º 2, alínea a), do RGPD).</li><li>Contas de administradores de igrejas, pedidos de verificação e gestão de publicações e eventos: a execução do serviço que pediste (artigo 6.º, n.º 1, alínea b)) e o teu consentimento explícito ao criares a conta ou pedires a verificação (artigo 9.º, n.º 2, alínea a)), bem como os dados que tornas manifestamente públicos nas páginas das igrejas (artigo 9.º, n.º 2, alínea e)).</li><li>Denúncias de publicações: o nosso interesse legítimo em moderar e manter o serviço seguro (artigo 6.º, n.º 1, alínea f)) e o teu consentimento explícito ao submeteres a denúncia (artigo 9.º, n.º 2, alínea a)), bem como o exercício ou a defesa de direitos em processo judicial, quando aplicável (artigo 9.º, n.º 2, alínea f)).</li></ul>
+<h2>10. Durante quanto tempo</h2>
+<ul><li>Sessões pseudónimas inativas: 12 meses sem utilização, com tudo o que guardavam, ou eliminação imediata se as apagares na app.</li><li>Gostos, igrejas seguidas e «Eu vou»: até os retirares.</li><li>Contas de administradores de igreja: enquanto estiverem ativas. Se as apagares na app, a eliminação é imediata; se pedires por email, até 30 dias.</li><li>Pedidos de verificação recusados ou pendentes e abandonados: até 90 dias, ou antes se o pedires.</li><li>Denúncias de publicações e registos de moderação: até 12 meses depois de resolvidos.</li><li>Publicações removidas: deixam de estar públicas de imediato e são eliminadas definitivamente dos servidores e das cópias de segurança em até 30 dias.</li><li>Publicações da igreja que continuam no perfil: ficam lá mesmo que apagues a tua conta, sem ligação a ti.</li><li>Emails com códigos únicos e registos técnicos de entrega e de servidor (Resend e Supabase): o prazo operacional curto dos respetivos subcontratantes, até 30 dias.</li></ul>
+<h2 id="apagar-conta">11. Apagar a conta e os dados</h2>
+<p>Conta de administrador de igreja, na app: Definições › Conta de igreja › Apagar conta. Isto apaga o email, os pedidos de verificação, a ligação às igrejas, as igrejas seguidas e os gostos. Também podes pedir o apagamento por email, para <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>, a partir do email da conta; nesse caso apagamos os dados em até 30 dias.</p>
+<p>Sessão pseudónima: apaga-se diretamente na app, em Definições › Privacidade › Apagar igrejas seguidas e gostos. Isto apaga as igrejas seguidas, os gostos, os «Eu vou» e a sessão. Como não associamos email nem nome ao identificador técnico, não conseguimos identificar a tua sessão a partir de um email; por isso este apagamento faz-se na app.</p>
+<h2>12. Os teus direitos</h2>
+<p>Podes pedir para ver, corrigir, apagar ou receber os teus dados, limitar ou recusar o seu uso e retirar o consentimento. Escreve para <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>. Respondemos a todos estes pedidos no prazo de um mês (artigo 12.º, n.º 3, do RGPD). Também podes apresentar reclamação à autoridade de controlo do país onde resides, na União Europeia ou no Espaço Económico Europeu; em Portugal, a Comissão Nacional de Proteção de Dados (CNPD, <a href="https://www.cnpd.pt">cnpd.pt</a>).</p>
+<h2>13. Crianças</h2>
+<p>O espaço Kids não pede dados nem tem comentários. Alguns vídeos são mostrados pelo YouTube. A idade mínima para usar as funcionalidades que guardam dados no servidor, como seguir igrejas, é de 13 anos em Portugal, ou até 16 anos consoante o Estado-Membro da União Europeia, salvo autorização dos pais ou de quem tenha a responsabilidade parental. Para gerir uma página de igreja é preciso ter pelo menos 18 anos.</p>
+<h2>14. Alterações</h2>
+<p>Se esta política mudar, publicamos aqui a nova versão com a data. Se a mudança for importante, avisamos na app.</p>
+</div>
+<div id="en" class="hidden">
+<h1>Privacy policy</h1>
+<p class="date">Effective from December 27, 2026</p>
+<h2>1. Who we are</h2>
+<p>Adventista is an independent project with no official connection to the Seventh-day Adventist Church. The data controller is Hugo de Oliveira Venâncio, an independent developer in Portugal. The app is published in the stores under the Wonderbiz developer account. Contact: <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>.</p>
+<h2>2. In short</h2>
+<ul><li>You can read, listen and study without an account. Notes, prayers, favourites and progress stay on your phone only.</li><li>If you follow a church, like a post or tap “I’m going”, that is stored on our server, linked to a pseudonymous session: a random technical identifier, with no name or email.</li><li>Only people who manage a church profile or administer the app have an account with an email address.</li><li>There is no advertising and no tracking, and we do not sell data.</li></ul>
+<h2>3. What stays on your phone only</h2>
+<p>Favourites, notes, highlights, prayers, testimonies, plan progress, Lesson notes and the church you mark as “My church”. We do not receive them. If you delete the app without making a backup, they are lost.</p>
+<h2>4. Location</h2>
+<p>It is used to calculate sunset, suggest your country and sort churches by distance. We do not receive it. To find out which country you are in, the app uses the phone’s own map service (Apple’s or Google’s), which receives the coordinates. You can refuse this permission.</p>
+<h2>5. Following churches, likes and “I’m going”</h2>
+<p>The first time you use one of these actions, the app creates a pseudonymous session: a random technical identifier, with no name or email. You do not create an account or give us any data that identifies you. With that identifier we store the churches you follow, your likes, the events you are going to and the reports you make. If you already have a church account, they are linked to it. Churches only see totals, never who it was. The administrator sees the reason for a report in order to handle it.</p>
+<p>Following a church may reveal your religion, which the law specially protects (Article 9 GDPR). That is why we only store it with your explicit consent, given before the first of these actions, and you can withdraw it at any time: unfollow, remove the like or untick “I’m going”, and the record is deleted.</p>
+<h2>6. People who manage a church</h2>
+<p>To request verification of the profile we store your email, name, role in the church and phone number. They are used to confirm that you represent the church and to let you sign in with a code. Only the app’s administrators can see them. People who manage the same profile can see each other’s name and role. You must be at least 18 to manage a church page.</p>
+<p>The information, photos and posts you add to the church profile are public. Ask for permission before posting photos of people, especially children.</p>
+<h2>7. Purchases</h2>
+<p>Adventista+ payments are handled by Apple or Google; we never see your payment details. RevenueCat confirms whether the subscription is active and receives a pseudonymous technical identifier and the purchase history in this app.</p>
+<h2>8. Services we use</h2>
+<p>We use these processors, which process data on our behalf and on our instructions:</p>
+<ul><li>Supabase (Supabase Pte. Ltd., Singapore): stores church and account data, hosted in the European Union, in Ireland. We have a data processing agreement with Supabase (Article 28 GDPR) and Standard Contractual Clauses for any access or transfers outside the European Economic Area.</li><li>Resend (United States): sends the email with the one-time sign-in code. It receives your email address. We have a data processing agreement; the transfer relies on Resend’s certification under the EU-U.S. Data Privacy Framework and on Standard Contractual Clauses.</li><li>RevenueCat (United States): confirms subscriptions using a pseudonymous technical identifier. We have a data processing agreement and the transfer relies on Standard Contractual Clauses.</li></ul>
+<p>There are also external content and media services: GitHub, YouTube, Adventech and Unsplash, as well as Adventist Church services, maps and Ellen White writings. When the app loads content, videos or images from these services, your device connects to them directly. These third parties receive the IP address and the technical data of the request and process them as independent controllers, under their own privacy policies. Videos are shown by YouTube.</p>
+<h2>9. Why we may use this data</h2>
+<ul><li>Following churches, likes and attendance (“I’m going”) in pseudonymous sessions: your explicit consent, given beforehand (Article 6(1)(a) and Article 9(2)(a) GDPR).</li><li>Church administrator accounts, verification requests and management of posts and events: performance of the service you requested (Article 6(1)(b)) and your explicit consent when you create the account or request verification (Article 9(2)(a)), as well as data you manifestly make public on the church pages (Article 9(2)(e)).</li><li>Reports of posts: our legitimate interest in moderation and keeping the service safe (Article 6(1)(f)) and your explicit consent when you submit the report (Article 9(2)(a)), as well as the establishment, exercise or defence of legal claims, where applicable (Article 9(2)(f)).</li></ul>
+<h2>10. For how long</h2>
+<ul><li>Inactive pseudonymous sessions: 12 months without use, with everything they stored, or immediate deletion if you delete them in the app.</li><li>Likes, followed churches and “I’m going”: until you remove them.</li><li>Church administrator accounts: while they are active. If you delete them in the app, deletion is immediate; if you ask by email, within 30 days.</li><li>Verification requests that are refused, or pending and abandoned: up to 90 days, or earlier if you ask.</li><li>Reports of posts and moderation records: up to 12 months after they are resolved.</li><li>Removed posts: they stop being public immediately and are permanently deleted from the servers and backups within 30 days.</li><li>Church posts that remain on the profile: they stay there even if you delete your account, with no link to you.</li><li>Emails with one-time codes and technical delivery and server logs (Resend and Supabase): the short operational period of the respective processors, up to 30 days.</li></ul>
+<h2 id="delete-account">11. Deleting your account and data</h2>
+<p>Church administrator account, in the app: Settings › Church account › Delete account. This deletes your email, verification requests, link to churches, followed churches and likes. You can also ask for deletion by email, at <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>, from the account’s email address; in that case we delete the data within 30 days.</p>
+<p>Pseudonymous session: it is deleted directly in the app, in Settings › Privacy › Delete followed churches and likes. This deletes the followed churches, likes, “I’m going” records and the session. Because we do not link an email address or name to the technical identifier, we cannot identify your session from an email; that is why this deletion is done in the app.</p>
+<h2>12. Your rights</h2>
+<p>You can ask to see, correct, delete or receive your data, restrict or object to its use, and withdraw consent. Write to <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>. We reply to all of these requests within one month (Article 12(3) GDPR). You can also lodge a complaint with the supervisory authority of the country where you live, in the European Union or the European Economic Area; in Portugal, the CNPD (<a href="https://www.cnpd.pt">cnpd.pt</a>).</p>
+<h2>13. Children</h2>
+<p>The Kids area asks for no data and has no comments. Some videos are shown by YouTube. The minimum age to use the features that store data on the server, such as following churches, is 13 in Portugal, or up to 16 depending on the EU Member State, unless a parent or the person with parental responsibility gives permission. You must be at least 18 to manage a church page.</p>
+<h2>14. Changes</h2>
+<p>If this policy changes, we publish the new version here with its date. If the change is important, we tell you in the app.</p>
+</div>
+<div id="es" class="hidden">
+<h1>Política de privacidad</h1>
+<p class="date">En vigor desde el 27 de diciembre de 2026</p>
+<h2>1. Quiénes somos</h2>
+<p>Adventista es un proyecto independiente, sin vínculo oficial con la Iglesia Adventista del Séptimo Día. El responsable del tratamiento de los datos es Hugo de Oliveira Venâncio, desarrollador independiente, en Portugal. La aplicación se publica en las tiendas con la cuenta de desarrollador Wonderbiz. Contacto: <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>.</p>
+<h2>2. En resumen</h2>
+<ul><li>Puedes leer, escuchar y estudiar sin cuenta. Notas, oraciones, favoritos y progreso se quedan solo en tu teléfono.</li><li>Si sigues una iglesia, te gusta una publicación o dices «Voy a ir», eso se guarda en nuestro servidor, vinculado a una sesión seudónima: un identificador técnico aleatorio, sin nombre ni correo.</li><li>Solo tiene cuenta con correo quien administra el perfil de una iglesia o la app.</li><li>No hay publicidad ni rastreo, y no vendemos datos.</li></ul>
+<h2>3. Lo que se queda solo en tu teléfono</h2>
+<p>Favoritos, notas, subrayados, oraciones, testimonios, progreso de los planes, notas de la Lección y la iglesia que marcas como «Mi iglesia». No los recibimos. Si borras la app sin hacer una copia de seguridad, se pierden.</p>
+<h2>4. Ubicación</h2>
+<p>Sirve para calcular la puesta de sol, sugerir el país y ordenar las iglesias por distancia. No la recibimos. Para saber en qué país estás, la app usa el servicio de mapas del propio teléfono (de Apple o de Google), que recibe las coordenadas. Puedes rechazar este permiso.</p>
+<h2>5. Seguir iglesias, «Me gusta» y «Voy a ir»</h2>
+<p>La primera vez que usas una de estas acciones, la app crea una sesión seudónima: un identificador técnico aleatorio, sin nombre ni correo. No creas una cuenta ni nos das datos que te identifiquen. Con ese identificador guardamos las iglesias que sigues, tus «Me gusta», los eventos a los que vas y las denuncias que haces. Si ya tienes cuenta de iglesia, quedan vinculados a ella. Las iglesias solo ven los totales, nunca quién fue. El administrador ve el motivo de una denuncia para poder atenderla.</p>
+<p>Seguir una iglesia puede revelar tu religión, que la ley protege de forma especial (artículo 9 del RGPD). Por eso solo lo guardamos con tu consentimiento explícito, dado antes de la primera de estas acciones, y puedes retirarlo cuando quieras: deja de seguir, quita el «Me gusta» o desmarca «Voy a ir», y el registro se borra.</p>
+<h2>6. Quien administra una iglesia</h2>
+<p>Para pedir la verificación del perfil guardamos tu correo, nombre, función en la iglesia y teléfono. Sirven para confirmar que representas a la iglesia y para que entres con un código. Solo los administradores de la app los ven. Las personas que administran el mismo perfil ven el nombre y la función de las demás. Para administrar una página de iglesia debes tener al menos 18 años.</p>
+<p>La información, las fotos y las publicaciones que pongas en el perfil de la iglesia son públicas. Antes de publicar fotos en las que aparezcan personas, sobre todo niños, pide autorización.</p>
+<h2>7. Compras</h2>
+<p>Los pagos de Adventista+ los gestiona Apple o Google; nunca vemos tus datos de pago. RevenueCat confirma si la suscripción está activa y recibe un identificador técnico seudónimo y el historial de compras en esta app.</p>
+<h2>8. Servicios que usamos</h2>
+<p>Usamos estos encargados del tratamiento, que tratan datos por nuestra cuenta y según nuestras instrucciones:</p>
+<ul><li>Supabase (Supabase Pte. Ltd., Singapur): guarda los datos de las iglesias y de las cuentas, alojados en la Unión Europea, en Irlanda. Tenemos con Supabase un contrato de tratamiento de datos (artículo 28 del RGPD) y Cláusulas Contractuales Tipo para posibles accesos o transferencias fuera del Espacio Económico Europeo.</li><li>Resend (Estados Unidos): envía el correo con el código único de acceso. Recibe tu dirección de correo. Tenemos un contrato de tratamiento de datos; la transferencia se basa en la certificación de Resend en el EU-U.S. Data Privacy Framework y en Cláusulas Contractuales Tipo.</li><li>RevenueCat (Estados Unidos): confirma las suscripciones con un identificador técnico seudónimo. Tenemos un contrato de tratamiento de datos y la transferencia se basa en Cláusulas Contractuales Tipo.</li></ul>
+<p>También hay servicios externos de contenidos y medios: GitHub, YouTube, Adventech y Unsplash, además de los servicios de la Iglesia Adventista, los mapas y los escritos de Elena G. de White. Cuando la app carga contenidos, videos o imágenes de estos servicios, tu dispositivo se conecta directamente a ellos. Estos terceros reciben la dirección IP y los datos técnicos de la solicitud y los tratan como responsables independientes, según sus propias políticas de privacidad. Los videos los muestra YouTube.</p>
+<h2>9. Por qué podemos usar estos datos</h2>
+<ul><li>Seguir iglesias, «Me gusta» y asistencia («Voy a ir») en sesiones seudónimas: tu consentimiento explícito, dado antes (artículo 6, apartado 1, letra a), y artículo 9, apartado 2, letra a), del RGPD).</li><li>Cuentas de administradores de iglesias, solicitudes de verificación y gestión de publicaciones y eventos: la ejecución del servicio que pediste (artículo 6, apartado 1, letra b)) y tu consentimiento explícito al crear la cuenta o pedir la verificación (artículo 9, apartado 2, letra a)), así como los datos que haces manifiestamente públicos en las páginas de las iglesias (artículo 9, apartado 2, letra e)).</li><li>Denuncias de publicaciones: nuestro interés legítimo en moderar y mantener el servicio seguro (artículo 6, apartado 1, letra f)) y tu consentimiento explícito al enviar la denuncia (artículo 9, apartado 2, letra a)), así como la formulación, el ejercicio o la defensa de reclamaciones, cuando proceda (artículo 9, apartado 2, letra f)).</li></ul>
+<h2>10. Durante cuánto tiempo</h2>
+<ul><li>Sesiones seudónimas inactivas: 12 meses sin uso, con todo lo que guardaban, o eliminación inmediata si las borras en la app.</li><li>«Me gusta», iglesias seguidas y «Voy a ir»: hasta que los quites.</li><li>Cuentas de administradores de iglesia: mientras estén activas. Si las borras en la app, la eliminación es inmediata; si lo pides por correo, en un plazo de hasta 30 días.</li><li>Solicitudes de verificación rechazadas, o pendientes y abandonadas: hasta 90 días, o antes si lo pides.</li><li>Denuncias de publicaciones y registros de moderación: hasta 12 meses después de resolverse.</li><li>Publicaciones eliminadas: dejan de ser públicas de inmediato y se eliminan definitivamente de los servidores y de las copias de seguridad en un plazo de hasta 30 días.</li><li>Publicaciones de la iglesia que siguen en el perfil: permanecen allí aunque borres tu cuenta, sin vínculo contigo.</li><li>Correos con códigos únicos y registros técnicos de entrega y de servidor (Resend y Supabase): el plazo operativo corto de los respectivos encargados, hasta 30 días.</li></ul>
+<h2 id="borrar-cuenta">11. Borrar la cuenta y los datos</h2>
+<p>Cuenta de administrador de iglesia, en la app: Ajustes › Cuenta de iglesia › Eliminar cuenta. Se borran el correo, las solicitudes de verificación, el vínculo con las iglesias, las iglesias seguidas y los «Me gusta». También puedes pedir el borrado por correo, a <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>, desde el correo de la cuenta; en ese caso borramos los datos en un plazo de hasta 30 días.</p>
+<p>Sesión seudónima: se borra directamente en la app, en Ajustes › Privacidad › Eliminar iglesias seguidas y «Me gusta». Esto borra las iglesias seguidas, los «Me gusta», los «Voy a ir» y la sesión. Como no asociamos ningún correo ni nombre al identificador técnico, no podemos identificar tu sesión a partir de un correo; por eso este borrado se hace en la app.</p>
+<h2>12. Tus derechos</h2>
+<p>Puedes pedir ver, corregir, borrar o recibir tus datos, limitar o rechazar su uso y retirar el consentimiento. Escribe a <a href="mailto:wonderbiz.pt@gmail.com">wonderbiz.pt@gmail.com</a>. Respondemos a todas estas solicitudes en el plazo de un mes (artículo 12, apartado 3, del RGPD). También puedes presentar una reclamación ante la autoridad de control del país donde resides, en la Unión Europea o el Espacio Económico Europeo; en Portugal, la CNPD (<a href="https://www.cnpd.pt">cnpd.pt</a>).</p>
+<h2>13. Niños</h2>
+<p>El espacio Kids no pide datos ni tiene comentarios. Algunos videos los muestra YouTube. La edad mínima para usar las funciones que guardan datos en el servidor, como seguir iglesias, es de 13 años en Portugal, o hasta 16 años según el Estado miembro de la Unión Europea, salvo autorización de los padres o de quien tenga la patria potestad. Para administrar una página de iglesia hay que tener al menos 18 años.</p>
+<h2>14. Cambios</h2>
+<p>Si esta política cambia, publicamos aquí la nueva versión con su fecha. Si el cambio es importante, avisamos en la app.</p>
+</div>
+</div>
+<script>
+function show(l){['pt','en','es'].forEach(function(k){document.getElementById(k).classList.toggle('hidden',k!==l)});document.documentElement.lang=l}
+var at={'#en':'en','#es':'es','#delete-account':'en','#borrar-cuenta':'es'}[location.hash];if(at){show(at);document.querySelector(location.hash).scrollIntoView()}
+</script>
 </body>
 </html>
